@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://bbtsh1briiedb"]
+
+[ext_resource type="AudioStream" uid="uid://cln6wrnc0o0w8" path="res://assets/audio/闪烁-爆炸(Blinn - Explosion)_爱给网_aigei_com.mp3" id="1_vxrs2"]
+
+[node name="Boom" type="AudioStreamPlayer2D" unique_id=337646488]
+stream = ExtResource("1_vxrs2")

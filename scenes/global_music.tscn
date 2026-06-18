@@ -1,0 +1,8 @@
+[gd_scene format=3 uid="uid://dh7dsbes3qn8v"]
+
+[ext_resource type="Script" uid="uid://dicuqaolnfukt" path="res://scripts/BGM.gd" id="1_p54fa"]
+[ext_resource type="AudioStream" uid="uid://ml6c8iq72a2v" path="res://assets/audio/亲子时光-活泼俏皮-儿童节快乐_爱给网_aigei_com.mp3" id="2_uf06q"]
+
+[node name="GlobalMusic" type="AudioStreamPlayer2D" unique_id=1312151085]
+stream = ExtResource("2_uf06q")
+script = ExtResource("1_p54fa")

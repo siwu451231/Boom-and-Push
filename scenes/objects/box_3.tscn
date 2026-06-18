@@ -1,0 +1,12 @@
+[gd_scene format=3 uid="uid://dpmtkf5vogxwk"]
+
+[ext_resource type="Texture2D" uid="uid://cwlyiukjwnek7" path="res://assets/sokoban_tilesheet.png" id="1_dtx16"]
+[ext_resource type="Script" uid="uid://c832m26f80kan" path="res://scripts/box.gd" id="2_7dtdo"]
+
+[node name="Box3" type="Node2D" unique_id=1133505591]
+script = ExtResource("2_7dtdo")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=700638040]
+texture = ExtResource("1_dtx16")
+region_enabled = true
+region_rect = Rect2(512, 64, 64, 64)
